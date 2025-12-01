@@ -1,10 +1,10 @@
 {
   "id": "Generation",
-  "title": "Generation",
+  "title": "Local AI Image Generator",
   "oneLiner": "Local generation of images with diffusive model API calls and local hosting, python backend",
   "demoUrl": "none",
   "screenshot": "./screenshot.png",
-  "kind": "page",
+  "kind": "project",
   "categories": ["AI", "Generative", "Images"],
   "tags": ["AI", "Generative", "Images"],
   "status": "published"
